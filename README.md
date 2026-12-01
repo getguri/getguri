@@ -6,7 +6,7 @@ I design and build scalable enterprise web applications, microservices, and prod
 
 ---
 
-### Core Technical Stack
+### Core Technical Stack 
 
 * **Frontend Architecture:** React, Angular, TypeScript, JavaScript (ES6+), RxJS, NgRx, HTML5/CSS3, WCAG Accessibility
 * **Backend & Cloud:** Node.js, Python (FastAPI), REST/GraphQL APIs, Microservices, Azure, Linux (RHEL)
